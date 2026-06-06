@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "fusion360": {
+      "command": "C:\\Users\\90531\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "args": ["-m", "fusion360_mcp.server"],
+      "cwd": "C:\\Users\\90531\\Desktop\\BERTALANFFY\\build\\products\\fusion360-mcp",
+      "env": {}
+    }
+  }
+}
